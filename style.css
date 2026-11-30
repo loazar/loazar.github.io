@@ -90,6 +90,7 @@ nav a:hover {
     background-color: transparent;
     cursor: pointer;
     font-size: 2rem;
+    color: black;
 }
 
 
@@ -103,7 +104,8 @@ nav a:hover {
     grid-template-columns: 1fr 1fr;
 }
 
-.faqPage, .aboutPage {
+.faqPage,
+.aboutPage {
     display: grid;
     justify-content: center;
     align-items: center;
@@ -111,17 +113,13 @@ nav a:hover {
     min-height: 75vh;
 }
 
-.faqPage section, .aboutPage section {
+.faqPage section,
+.aboutPage section {
     padding: 2rem;
     display: grid;
     gap: 2rem;
     box-shadow: 2px 2px 2px 2px #999;
 }
-
-
-
-
-
 
 .top {
     display: grid;

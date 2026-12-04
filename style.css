@@ -14,7 +14,8 @@ html {
 }
 
 .hidden {
-    display: none;
+    transform: translateY(-50vh);
+    height: 20px;
 }
 
 img {
@@ -42,7 +43,7 @@ main,
 footer,
 nav,
 .card {
-    min-height: 10vh;
+    min-height: 2vh;
     border: 1px solid;
     padding: 3%;
 }
@@ -53,6 +54,8 @@ header {
 
 main {
     background-color: greenyellow;
+    display: grid;
+    gap: 20px;
 }
 
 footer {
@@ -73,6 +76,8 @@ footer {
 nav {
     display: grid;
     gap: 25px;
+    transition: all 1s;
+    height: 30vh;
 }
 
 nav a {
@@ -95,7 +100,7 @@ nav a:hover {
 
 
 .card {
-    background-color: rgb(0, 255, 136);
+    background-color: rgb(0, 255, 135);
     padding: 5%;
 }
 
@@ -124,10 +129,16 @@ nav a:hover {
 .top {
     display: grid;
     background-color: blue;
+    grid-template-columns: 70px auto;
+    align-items: center;
 }
 
 .top h1 {
     text-align: center;
+}
+
+.loga {
+    height: 70px;
 }
 
 @media(min-width:700px) {
